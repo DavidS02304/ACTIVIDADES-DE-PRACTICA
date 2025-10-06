@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jesus david\\source\\repos\\ACTIVIDAD DE PRACTICA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E19527B4-3606-4B2A-8DAA-11C1FBCCCC41}|ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.vcxproj|C:\\Users\\jesus david\\source\\repos\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E19527B4-3606-4B2A-8DAA-11C1FBCCCC41}|ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.vcxproj|solutionrelative:ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ACTIVIDAD DE PRACTICA.cpp",
+              "DocumentMoniker": "C:\\Users\\jesus david\\source\\repos\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp",
+              "RelativeDocumentMoniker": "ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp",
+              "ToolTip": "C:\\Users\\jesus david\\source\\repos\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp",
+              "RelativeToolTip": "ACTIVIDAD DE PRACTICA\\ACTIVIDAD DE PRACTICA.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-06T22:30:28.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
